@@ -1,0 +1,21 @@
+{
+"home.menubar.create": "Создать",
+"home.menubar.examples": "Примеры",
+"home.menubar.status": "Статус",
+"home.menubar.search": "Поиск проектов на PM...",
+"home.section.welcomemessage": "Добро пожаловать на главную страницу DinosaurMod!",
+"home.section.examplesmessage": "Добро пожаловать на страницу примеров DinosaurMod!",
+"home.section.recentchanges.title": "Недавние изменения",
+"home.section.recentchanges.failmessage": "Не удалось загрузить недавние изменения.",
+"home.section.recentchanges.seemore": "Показать еще",
+"home.footer.notaffiliated": "DinosaurMod не связан со Scratch, TurboWarp, PenguinMod, командой Scratch (Scratch Team) или фондом Scratch Foundation.",
+"home.footer.website": "Веб-сайт",
+"home.footer.community": "Сообщество",
+"home.footer.donate": "Поддержать проект",
+"home.footer.row1.editor": "Редактор",
+"home.footer.row1.credits": "Авторы",
+"home.footer.row1.examples": "Примеры",
+"home.footer.row1.source": "Исходный код",
+"home.footer.row1.status": "Статус",
+"home.footer.row2.issue": "Сообщить о проблеме"
+}
