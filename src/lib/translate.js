@@ -22,6 +22,8 @@ $(document).ready(function(){
     $('.menu-bar_language-option').click(function () {
         const selectedLanguage = $(this).data('language');
         localStorage.setItem('chosenLocale', selectedLanguage);
-        window.location.reload();
+        window.dispatchEvent(new CustomEvent('dino-locale-change', {
+            detail: { locale: selectedLanguage }
+        }));
     });
 });
