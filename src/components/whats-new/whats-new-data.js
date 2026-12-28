@@ -1,9 +1,9 @@
-import blockFonts from './blockfonts.gif'
+import releasedAndFontSize from './releasedAndFontSize.png'
 
 export default {
-    message: "You can now change the fonts of blocks and dropdowns with an addon!",
+    message: "There's now new key released blocks and a font size option in the custom block font addon!",
     author: "Gabs The Mr Incredible Maker (GabsTheCuriousKid)",
-    picture: blockFonts,
+    picture: releasedAndFontSize,
     avatarUrl: "https://avatars.githubusercontent.com/u/140965985?v=4&size=40",
     secondMessage: "Sorry for the awful quality :(",
     pictureData: {
