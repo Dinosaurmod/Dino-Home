@@ -1,0 +1,21 @@
+{
+"home.menubar.create": "إنشاء",
+"home.menubar.examples": "أمثلة",
+"home.menubar.status": "الحالة",
+"home.menubar.search": "البحث عن مشاريع على PM...",
+"home.section.welcomemessage": "مرحباً بك في الصفحة الرئيسية لـ DinosaurMod!",
+"home.section.examplesmessage": "مرحباً بك في صفحة الأمثلة الخاصة بـ DinosaurMod!",
+"home.section.recentchanges.title": "التغييرات الأخيرة",
+"home.section.recentchanges.failmessage": "فشل تحميل التغييرات الأخيرة.",
+"home.section.recentchanges.seemore": "عرض المزيد",
+"home.footer.notaffiliated": "DinosaurMod ليست تابعة لـ Scratch أو TurboWarp أو PenguinMod أو فريق Scratch أو مؤسسة Scratch.",
+"home.footer.website": "الموقع الإلكتروني",
+"home.footer.community": "المجتمع",
+"home.footer.donate": "تبرع",
+"home.footer.row1.editor": "المحرر",
+"home.footer.row1.credits": "حقوق العمل",
+"home.footer.row1.examples": "أمثلة",
+"home.footer.row1.source": "المصدر",
+"home.footer.row1.status": "الحالة",
+"home.footer.row2.issue": "الإبلاغ عن مشكلة"
+}
