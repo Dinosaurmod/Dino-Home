@@ -17,7 +17,7 @@ import ru from './translations/ru.json';
 
 import GUI from './containers/gui.jsx';
 
-const messages = {,
+const messages = {
     "ar": ar
     "de": de,
     "en": en,
