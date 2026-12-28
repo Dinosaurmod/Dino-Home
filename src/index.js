@@ -23,11 +23,28 @@ const messages = {
     "pl": pl
 };
 
-const chosenLocale = localStorage.getItem('chosenLocale');
+const chosenLocale = localStorage.getItem('chosenLocale') || 'en';
+const root = document.getElementById('root');
+const locale = messages[chosenLocale] ? chosenLocale : 'en';
 
-ReactDOM.render(
-    <IntlProvider locale={chosenLocale} messages={messages[chosenLocale]}>
-        <GUI />
-    </IntlProvider>,
-    document.getElementById('root')
-);
+const renderApp = (selectedLocale) => {
+    const supportedLocale = messages[selectedLocale] ? selectedLocale : 'en';
+    document.documentElement.lang = supportedLocale;
+
+    ReactDOM.render(
+        <IntlProvider key={supportedLocale} locale={supportedLocale} messages={messages[supportedLocale]}>
+            <GUI />
+        </IntlProvider>,
+        root
+    );
+};
+
+renderApp(locale);
+
+window.addEventListener('dino-locale-change', (event) => {
+    const selectedLocale = event.detail && event.detail.locale;
+    if (!messages[selectedLocale]) return;
+
+    localStorage.setItem('chosenLocale', selectedLocale);
+    renderApp(selectedLocale);
+});
