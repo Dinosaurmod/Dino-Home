@@ -7,11 +7,13 @@ import './lib/translate.js';
 import './lib/recent-changes.js';
 import './css/index.css';
 
+import ar from './translations/ar.json';
 import de from './translations/de.json';
 import en from './translations/en.json';
 import es from './translations/es.json';
 import es419 from './translations/es-419.json';
 import pl from './translations/pl.json';
+import ru from './translations/ru.json';
 
 import GUI from './containers/gui.jsx';
 
@@ -40,11 +42,3 @@ const renderApp = (selectedLocale) => {
 };
 
 renderApp(locale);
-
-window.addEventListener('dino-locale-change', (event) => {
-    const selectedLocale = event.detail && event.detail.locale;
-    if (!messages[selectedLocale]) return;
-
-    localStorage.setItem('chosenLocale', selectedLocale);
-    renderApp(selectedLocale);
-});

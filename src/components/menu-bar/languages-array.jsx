@@ -2,6 +2,10 @@ import React from 'react';
 
 const languagesArray = [
     {
+        name: "العربية",
+        lang: "ar",
+    },
+    {
         name: "Deutsch",
         lang: "de",
     },
@@ -20,6 +24,10 @@ const languagesArray = [
     {
         name: "Polski",
         lang: "pl",
+    },
+    {
+        name: "Русский",
+        lang: "ru",
     },
 ];
 

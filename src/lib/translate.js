@@ -1,5 +1,5 @@
 $(document).ready(function(){
-    const supportedLocales = ['de', 'en', 'es', 'es-419', 'pl'];
+    const supportedLocales = ['ar', 'de', 'en', 'es', 'es-419', 'pl', 'ru'];
     const browserLocale = (navigator.language || 'en').toLowerCase();
     const baseLocale = browserLocale.includes('es-') ? browserLocale : browserLocale.split('-')[0];
 
@@ -22,8 +22,6 @@ $(document).ready(function(){
     $('.menu-bar_language-option').click(function () {
         const selectedLanguage = $(this).data('language');
         localStorage.setItem('chosenLocale', selectedLanguage);
-        window.dispatchEvent(new CustomEvent('dino-locale-change', {
-            detail: { locale: selectedLanguage }
-        }));
+        window.location.reload(); // this doesn't reload other dinosaurmod pages like the editor
     });
 });
