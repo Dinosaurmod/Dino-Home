@@ -8,6 +8,6 @@ export default {
     secondMessage: "Sorry for the awful quality :(",
     pictureData: {
         width: "450px",
-        height: "200px"
+        height: "275px"
     }
 }
