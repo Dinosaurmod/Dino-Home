@@ -17,12 +17,14 @@ import ru from './translations/ru.json';
 
 import GUI from './containers/gui.jsx';
 
-const messages = {
+const messages = {,
+    "ar": ar
     "de": de,
     "en": en,
     "es": es,
     "es-419": es419,
-    "pl": pl
+    "pl": pl,
+    "ru": ru
 };
 
 const chosenLocale = localStorage.getItem('chosenLocale') || 'en';
