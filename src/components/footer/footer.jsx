@@ -81,7 +81,6 @@ const FooterComponent = function (props) {
             <div className="footer-row">
                 <h3>{Utils.formatMessage(messages.donateText, intl, "Donate")}</h3>
                 <a href="https://penguinmod.com/donate">PenguinMod</a>
-                <a href="https://github.com/sponsors/GarboMuffin">TurboWarp</a>
                 <a href="https://www.scratchfoundation.org/donate">Scratch</a>
             </div>
         </footer>
